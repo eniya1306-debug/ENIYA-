@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eniya Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Times New Roman', serif;
+      background: linear-gradient(to right, pink, lightblue);
+      color: #000;
+      font-size: 1.5em;
+      scroll-behavior: smooth;
+    }
+
+    /* Navbar */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(0, 0, 0, 0.7);
+      padding: 12px 0;
+      text-align: center;
+      z-index: 1000;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-size: 1em;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: yellow;
+    }
+
+    /* Hero Section */
+    header {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.2em;
+      color: darkblue;
+      margin: 0;
+    }
+    header h3 {
+      margin: 10px 0 20px;
+    }
+    .btn {
+      background: yellow;
+      color: black;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-size: 1em;
+      font-weight: bold;
+      cursor: pointer;
+      border: none;
+      text-decoration: none;
+    }
+
+    /* Sections */
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+    section h2 {
+      font-size: 1.8em;
+      color: darkblue;
+      margin-bottom: 20px;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li {
+      margin: 8px 0;
+    }
+
+    .contact {
+      background: rgba(0, 0, 0, 0.1);
+      padding: 20px;
+      border-radius: 10px;
+      display: inline-block;
+    }
+    .contact a {
+      color: darkblue;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#certificates">Certificates</a>
+    <a href="#hobbies">Hobbies</a>
+    <a href="#strength">Strength</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Hero -->
+  <header>
+    <h1>Eniya. L</h1>
+    <h3>BCA Student - 2nd Year</h3>
+    <a href="#about" class="btn">Know More</a>
+  </header>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I have done my schooling at Government Girls Higher Secondary School in Thmiri. <br>
+      I am currently pursuing my BCA (Bachelor of Computer Applications) in 2nd year at <br>
+      Arcot Sri Mahaalakshmi Women's College. I'm passionate about learning new <br>
+      technologies and developing my coding skills.
+    </p>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>C Programming</li>
+      <li>C++</li>
+      <li>DCA (Diploma in Computer Applications)</li>
+      <li>Typing (English Junior)</li>
+    </ul>
+  </section>
+
+  <!-- Certificates Section -->
+  <section id="certificates">
+    <h2>Certificates</h2>
+    <ul>
+      <li>Running</li>
+      <li>Cokko</li>
+    </ul>
+  </section>
+
+  <!-- Hobbies Section -->
+  <section id="hobbies">
+    <h2>Hobbies</h2>
+    <p>I like dancing 💃</p>
+  </section>
+
+  <!-- Strength Section -->
+  <section id="strength">
+    <h2>Strength</h2>
+    <p>I'm a motivated person 💪</p>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact">
+      <p>Email: <a href="mailto:eniya1306@gmail.com">eniya1306@gmail.com</a></p>
+    </div>
+  </section>
+</body>
+</html>
